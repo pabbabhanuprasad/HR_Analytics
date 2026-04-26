@@ -1,0 +1,201 @@
+Employee_ID,Join_Date,Exit_Date,Status,Salary,Transfer_Flag
+1,02-04-2019,24-01-2021,Inactive,1443716,Yes
+2,15-08-2024,Still Working,Active,355649,Yes
+3,11-02-2024,Still Working,Active,1186286,No
+4,12-02-2021,12-04-2023,Inactive,1021327,No
+5,27-06-2018,Still Working,Active,914839,No
+6,22-06-2024,19-02-2025,Inactive,788197,Yes
+7,06-04-2022,05-02-2026,Inactive,739368,No
+8,20-10-2018,Still Working,Active,866121,Yes
+9,21-08-2021,Still Working,Active,961552,No
+10,01-01-2021,15-06-2024,Inactive,1262282,Yes
+11,20-12-2020,22-05-2024,Inactive,759948,Yes
+12,19-09-2023,Still Working,Active,635506,No
+13,08-09-2024,06-02-2027,Inactive,540232,No
+14,25-10-2021,11-07-2024,Inactive,674660,Yes
+15,07-05-2021,Still Working,Active,638792,Yes
+16,19-09-2024,Still Working,Active,421477,Yes
+17,12-05-2024,Still Working,Active,1296739,Yes
+18,21-12-2020,Still Working,Active,953716,No
+19,10-03-2022,Still Working,Active,434272,No
+20,28-03-2018,Still Working,Active,423467,Yes
+21,04-10-2018,Still Working,Active,1317987,Yes
+22,18-01-2024,10-07-2027,Inactive,1153666,Yes
+23,22-01-2019,30-09-2021,Inactive,413605,Yes
+24,06-09-2018,Still Working,Active,1424672,No
+25,29-07-2019,Still Working,Active,1454115,Yes
+26,27-07-2018,Still Working,Active,1152312,No
+27,26-05-2023,02-12-2025,Inactive,856171,No
+28,14-03-2021,Still Working,Active,756551,Yes
+29,30-06-2024,Still Working,Active,1299897,Yes
+30,21-08-2018,Still Working,Active,793258,No
+31,07-05-2019,Still Working,Active,1485366,No
+32,04-12-2020,17-12-2022,Inactive,929139,No
+33,19-07-2021,Still Working,Active,1427501,Yes
+34,04-09-2023,26-11-2025,Inactive,1218939,No
+35,10-11-2024,Still Working,Active,854625,Yes
+36,15-03-2019,Still Working,Active,1019072,Yes
+37,17-12-2020,Still Working,Active,880240,Yes
+38,15-01-2018,Still Working,Active,1196924,Yes
+39,04-04-2019,13-05-2020,Inactive,567272,Yes
+40,16-06-2021,Still Working,Active,823301,Yes
+41,19-12-2021,Still Working,Active,640790,Yes
+42,16-08-2022,04-10-2024,Inactive,526692,No
+43,08-06-2018,Still Working,Active,777302,Yes
+44,07-04-2018,Still Working,Active,885367,No
+45,18-09-2023,Still Working,Active,674483,No
+46,06-06-2018,19-02-2021,Inactive,698624,No
+47,01-07-2018,Still Working,Active,992479,No
+48,26-05-2019,Still Working,Active,920033,Yes
+49,25-02-2020,Still Working,Active,300851,No
+50,21-03-2021,28-09-2024,Inactive,748164,No
+51,27-11-2019,Still Working,Active,950996,Yes
+52,26-03-2020,06-10-2020,Inactive,707760,No
+53,18-07-2023,Still Working,Active,668861,No
+54,25-07-2018,Still Working,Active,1274427,No
+55,18-12-2022,Still Working,Active,1295464,No
+56,27-11-2020,Still Working,Active,1222479,Yes
+57,16-03-2021,12-05-2023,Inactive,1103283,Yes
+58,26-05-2020,16-12-2022,Inactive,1181104,No
+59,20-07-2024,Still Working,Active,926236,No
+60,13-09-2022,Still Working,Active,1214014,No
+61,29-04-2018,Still Working,Active,1420138,Yes
+62,02-06-2022,Still Working,Active,1268251,Yes
+63,25-07-2018,02-09-2020,Inactive,1095085,No
+64,23-09-2022,17-06-2023,Inactive,443903,Yes
+65,08-05-2018,Still Working,Active,1293129,Yes
+66,29-04-2024,Still Working,Active,540192,Yes
+67,28-06-2021,27-11-2021,Inactive,809292,Yes
+68,20-05-2021,Still Working,Active,1198373,No
+69,10-10-2018,Still Working,Active,1209164,No
+70,27-02-2023,Still Working,Active,1213465,No
+71,13-08-2021,Still Working,Active,1274564,No
+72,09-10-2021,13-11-2023,Inactive,841804,No
+73,19-02-2021,Still Working,Active,806160,No
+74,25-06-2023,Still Working,Active,336161,Yes
+75,20-04-2021,09-12-2022,Inactive,1454248,No
+76,12-12-2021,Still Working,Active,703878,No
+77,05-05-2019,Still Working,Active,1315438,No
+78,11-08-2024,Still Working,Active,777066,No
+79,05-01-2020,Still Working,Active,1460477,No
+80,02-06-2019,Still Working,Active,896302,No
+81,15-05-2023,Still Working,Active,437035,No
+82,08-07-2023,27-04-2027,Inactive,1480360,No
+83,15-12-2018,Still Working,Active,1228453,No
+84,07-08-2024,Still Working,Active,742551,No
+85,29-11-2018,27-02-2020,Inactive,1244774,No
+86,07-04-2021,26-02-2023,Inactive,789525,No
+87,12-08-2024,Still Working,Active,612453,No
+88,06-08-2019,18-10-2020,Inactive,1282930,No
+89,07-07-2022,Still Working,Active,383594,No
+90,13-08-2021,Still Working,Active,865205,Yes
+91,19-12-2019,Still Working,Active,1214117,No
+92,09-01-2019,Still Working,Active,637274,No
+93,14-08-2022,Still Working,Active,959590,No
+94,17-08-2021,01-03-2024,Inactive,693389,No
+95,25-12-2024,Still Working,Active,1451797,Yes
+96,25-03-2021,Still Working,Active,801843,Yes
+97,26-06-2021,Still Working,Active,537945,No
+98,27-04-2019,Still Working,Active,1311874,No
+99,25-09-2020,Still Working,Active,446402,No
+100,27-08-2022,Still Working,Active,926116,No
+101,01-09-2019,Still Working,Active,974816,Yes
+102,05-09-2020,Still Working,Active,1291903,No
+103,01-05-2022,Still Working,Active,1353380,No
+104,16-02-2019,Still Working,Active,602315,No
+105,25-09-2019,28-06-2021,Inactive,1419087,No
+106,21-07-2021,Still Working,Active,902677,Yes
+107,06-01-2019,Still Working,Active,928025,Yes
+108,08-07-2018,Still Working,Active,605281,Yes
+109,16-12-2023,Still Working,Active,1102253,Yes
+110,01-08-2023,Still Working,Active,835458,Yes
+111,21-03-2023,Still Working,Active,927371,No
+112,21-10-2020,Still Working,Active,797456,No
+113,31-05-2024,Still Working,Active,316982,Yes
+114,19-10-2024,Still Working,Active,698735,No
+115,15-07-2019,Still Working,Active,1065169,Yes
+116,05-01-2019,Still Working,Active,1431220,No
+117,15-12-2023,Still Working,Active,918956,No
+118,17-04-2019,Still Working,Active,1468769,No
+119,05-01-2019,Still Working,Active,849792,No
+120,02-03-2022,01-10-2023,Inactive,432575,No
+121,22-05-2021,Still Working,Active,1333108,Yes
+122,03-02-2019,18-05-2022,Inactive,1432865,No
+123,02-08-2024,Still Working,Active,1155881,No
+124,15-05-2018,Still Working,Active,1060607,Yes
+125,13-02-2022,Still Working,Active,698057,Yes
+126,06-02-2023,24-07-2024,Inactive,564081,Yes
+127,09-10-2018,Still Working,Active,609443,Yes
+128,09-02-2021,Still Working,Active,354064,Yes
+129,02-03-2018,Still Working,Active,856516,Yes
+130,04-06-2019,Still Working,Active,1059250,Yes
+131,26-01-2023,Still Working,Active,365327,Yes
+132,16-05-2023,Still Working,Active,469429,No
+133,27-10-2024,20-10-2025,Inactive,1360217,No
+134,11-02-2019,Still Working,Active,1167829,No
+135,01-02-2023,Still Working,Active,834542,No
+136,18-09-2019,Still Working,Active,1205710,Yes
+137,07-03-2022,Still Working,Active,1041548,No
+138,30-07-2018,Still Working,Active,1364121,Yes
+139,26-09-2019,Still Working,Active,884199,Yes
+140,24-10-2022,Still Working,Active,873089,No
+141,23-10-2021,Still Working,Active,364292,Yes
+142,13-12-2023,29-07-2026,Inactive,980280,Yes
+143,04-08-2018,30-04-2022,Inactive,1189223,No
+144,22-10-2024,Still Working,Active,532552,No
+145,26-08-2024,Still Working,Active,414886,Yes
+146,17-04-2020,Still Working,Active,551625,Yes
+147,31-07-2023,Still Working,Active,1471728,No
+148,23-10-2018,Still Working,Active,463289,No
+149,16-06-2024,Still Working,Active,343739,No
+150,05-12-2019,Still Working,Active,522011,Yes
+151,20-11-2022,Still Working,Active,1012010,Yes
+152,26-09-2021,Still Working,Active,609728,Yes
+153,26-02-2019,14-07-2020,Inactive,1336238,No
+154,28-04-2024,Still Working,Active,443206,No
+155,17-12-2022,Still Working,Active,455589,No
+156,07-03-2023,Still Working,Active,489365,No
+157,11-03-2023,Still Working,Active,1297466,Yes
+158,11-09-2018,Still Working,Active,819556,No
+159,05-12-2022,Still Working,Active,1112471,No
+160,17-10-2021,Still Working,Active,1470133,No
+161,09-03-2021,20-02-2025,Inactive,596596,No
+162,24-06-2021,Still Working,Active,1472144,No
+163,07-09-2021,Still Working,Active,1060422,No
+164,09-01-2020,Still Working,Active,624943,Yes
+165,26-04-2021,Still Working,Active,1090038,Yes
+166,27-10-2019,06-08-2023,Inactive,1063991,Yes
+167,25-12-2022,Still Working,Active,1283597,Yes
+168,15-02-2022,Still Working,Active,1100844,No
+169,26-10-2019,Still Working,Active,1307871,No
+170,21-03-2024,Still Working,Active,636199,No
+171,15-01-2023,Still Working,Active,1246083,No
+172,20-04-2018,Still Working,Active,1086248,Yes
+173,26-04-2018,Still Working,Active,901629,No
+174,23-07-2019,Still Working,Active,836711,Yes
+175,05-09-2019,Still Working,Active,931559,Yes
+176,15-07-2018,23-05-2022,Inactive,1348217,Yes
+177,12-10-2023,Still Working,Active,1039908,Yes
+178,26-05-2024,Still Working,Active,1441022,Yes
+179,19-05-2022,Still Working,Active,334062,No
+180,04-10-2018,Still Working,Active,1038824,No
+181,19-12-2019,Still Working,Active,582806,Yes
+182,18-02-2023,14-07-2024,Inactive,1380837,No
+183,03-02-2024,Still Working,Active,400252,No
+184,24-01-2021,27-05-2023,Inactive,691784,No
+185,31-07-2023,Still Working,Active,1203048,Yes
+186,13-02-2024,19-12-2024,Inactive,1193630,Yes
+187,24-12-2022,Still Working,Active,420288,Yes
+188,22-07-2022,Still Working,Active,1218915,Yes
+189,02-06-2019,23-04-2023,Inactive,621783,No
+190,28-02-2022,Still Working,Active,959314,No
+191,19-10-2020,Still Working,Active,546962,No
+192,02-12-2020,Still Working,Active,584643,Yes
+193,26-01-2023,02-11-2025,Inactive,1437015,No
+194,13-05-2021,Still Working,Active,721486,Yes
+195,27-08-2020,Still Working,Active,1456887,Yes
+196,11-11-2024,Still Working,Active,1161499,No
+197,12-06-2024,01-07-2026,Inactive,1384982,No
+198,10-06-2019,Still Working,Active,416209,Yes
+199,24-10-2023,03-01-2025,Inactive,895692,Yes
+200,23-10-2020,04-03-2024,Inactive,653655,Yes
